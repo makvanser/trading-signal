@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+
+# Runtime/cache data
+cache/
+logs/
+reports/
+state/
+state_backtest/
+
+# Local environment files
+.env
+.env.*
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
